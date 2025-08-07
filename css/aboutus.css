@@ -1,0 +1,46 @@
+body {
+  background: url('image.png') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+  color:black;
+}
+
+.about-section {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 60px 30px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.3);
+  margin-top: 100px;
+}
+
+.about-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ff4e4e;
+}
+
+.highlight {
+  color: #66ff99;
+  font-weight: bold;
+}
+
+.slogan {
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 20px;
+  color: #ffd700;
+}
+
+ul.features li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.tagline {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #00ffd0;
+  text-shadow: 1px 1px 4px #000;
+}
